@@ -2,6 +2,10 @@
 
 Sonic Frameworks Idle Tracker notices when you step away from your computer, so SonicDE can dim the screen, lock it or save power.
 
+## 6.33.0 (2026-12-29)
+
+- Behind the scenes: repository tidying.
+
 ## 6.31.0 (2026-10-20)
 
 No SonicDE-specific changes in this release; it brings the package up to date with upstream.
